@@ -1,14 +1,25 @@
 [
   {
-    "property": "mod.nyancats.enable_nyan_cats",
-    "label": "Enable Nyan Cats Gallery",
+    "property": "z0.catto.nyancats",
+    "label": "Enable Nyan Cat and friends.",
     "type": "checkbox",
     "defaultValue": true
   },
   {
-    "property": "mod.nyancats.enable_bongo_cat",
-    "label": "Enable Bongo Cat",
+    "property": "z0.catto.bongocat",
+    "label": "Show Bongo Cat",
     "type": "checkbox",
-    "defaultValue": true
+    "defaultValue": false
+  },
+  {
+    "property": "z0.catto.bongocat.position",
+    "label": "Bongo Cat position",
+    "type": "dropdown",
+    "placeholder": "Center",
+    "options": [
+      { "label": "Left", "value": "left" },
+      { "label": "Right", "value": "right" },
+      { "label": "Side", "value": "side" }
+    ]
   }
 ]
